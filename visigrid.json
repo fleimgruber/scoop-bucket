@@ -9,8 +9,16 @@
             "hash": "3f95121e347647d76090de592f2655f0f9cf7cc6c3254903983c84d9a0f0a81f"
         }
     },
-    "extract_dir": "visigrid",
-    "bin": "visigrid.exe",
+    "extract_dir": "VisiGrid-windows-x64",
+    "bin": [
+        [
+            "visigrid.exe",
+            "visigrid"],
+        [
+            "vgrid.exe",
+            "vgrid"
+        ]
+    ],
     "shortcuts": [
         [
             "visigrid.exe",
