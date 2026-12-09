@@ -1,12 +1,12 @@
 {
-    "version": "0.3.5",
+    "version": "0.4",
     "description": "Hollow is a terminal emulator built in Zig with a LuaJIT scripting layer and `libghostty-vt` for VT parsing and rendering.",
     "homepage": "https://github.com/sudo-tee/hollow",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sudo-tee/hollow/releases/download/v0.3.5/hollow-windows-x86_64.zip",
-            "hash": "30922a25f7886fc623625599915d2d828b62e5696ec2422f2704e76e08705076"
+            "url": "https://github.com/sudo-tee/hollow/releases/download/v0.4/hollow-windows-x86_64.zip",
+            "hash": "be4d7c495d3762e09d9d2424a4fce2a6ad6e757663b2933e3f249e9c2c664d92"
         }
     },
     "extract_dir": "hollow",
